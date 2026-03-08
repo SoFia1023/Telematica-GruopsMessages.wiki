@@ -7,18 +7,7 @@ ST0263 Telemática / SI3007 Sistemas Distribuidos · EAFIT 2026-1<br>
 Isabela Acosta Pareja · Sofia Acosta Pareja · Maria Mercedes Olaya López</p>
 </blockquote>
 <hr>
-<h2>Tabla de Contenidos</h2>
-<ol>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#1-qu%C3%A9-es-este-documento">Qué es este documento</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#2-por-qu%C3%A9-java-y-spring-boot">Por qué Java y Spring Boot</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#3-el-monolito-est%C3%A1-partido-por-m%C3%B3dulos-a-prop%C3%B3sito">El monolito está partido por módulos a propósito</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#4-autenticaci%C3%B3n-stateless-con-jwt">Autenticación stateless con JWT</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#5-websocket-con-stomp-para-mensajer%C3%ADa-en-tiempo-real">WebSocket con STOMP para mensajería en tiempo real</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#6-base-de-datos-y-archivos">Base de datos y archivos</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#7-presencia-online-en-memoria">Presencia online en memoria</a></li>
-<li><a href="https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#8-lo-que-viene-en-la-entrega-2">Lo que viene en la Entrega 2</a></li>
-</ol>
-<hr>
+
 <h2>1. Qué es este documento</h2>
 <p>Este documento explica las decisiones de diseño que tomamos al construir GroupChat como un monolito <strong>(Entrega 1 — Semana 7)</strong> y cómo esas decisiones fueron pensadas con la vista puesta en la arquitectura distribuida que requiere la Entrega 2.</p>
 <p>La referencia fue <strong>Microsoft Teams</strong>: grupos con canales de texto, mensajes directos, archivos compartidos y estado online. No es una copia de WhatsApp en cuanto a lo individual — el énfasis está en los grupos.</p>
