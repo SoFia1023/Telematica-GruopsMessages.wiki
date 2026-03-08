@@ -50,16 +50,6 @@ shared/ | Enums y manejo de errores global
 
 ---
 
-## Tabla de Contenidos
-
-1. [[Qué es este documento](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#1-qu%C3%A9-es-este-documento)](#1-qué-es-este-documento)
-2. [[Por qué Java y Spring Boot](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#2-por-qu%C3%A9-java-y-spring-boot)](#2-por-qué-java-y-spring-boot)
-3. [[El monolito está partido por módulos a propósito](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#3-el-monolito-est%C3%A1-partido-por-m%C3%B3dulos-a-prop%C3%B3sito)](#3-el-monolito-está-partido-por-módulos-a-propósito)
-4. [[Autenticación stateless con JWT](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#4-autenticaci%C3%B3n-stateless-con-jwt)](#4-autenticación-stateless-con-jwt)
-5. [[WebSocket con STOMP para mensajería en tiempo real](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#5-websocket-con-stomp-para-mensajer%C3%ADa-en-tiempo-real)](#5-websocket-con-stomp-para-mensajería-en-tiempo-real)
-6. [[Base de datos y archivos](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#6-base-de-datos-y-archivos)](#6-base-de-datos-y-archivos)
-7. [[Presencia online en memoria](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#7-presencia-online-en-memoria)](#7-presencia-online-en-memoria)
-8. [[Lo que viene en la Entrega 2](https://claude.ai/chat/c4158796-ec0b-4243-a26e-34752eca6618#8-lo-que-viene-en-la-entrega-2)](#8-lo-que-viene-en-la-entrega-2)
 
 ---
 
