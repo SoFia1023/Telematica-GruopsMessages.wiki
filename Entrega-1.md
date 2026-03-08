@@ -196,3 +196,6 @@ El proyecto pide para la Entrega 2 (Semana 13) una arquitectura distribuida real
 | Un solo servidor en AWS EC2 | EKS (Kubernetes) con múltiples pods, ingress y autoescalado |
 | Sin coordinación distribuida | etcd o Consul para configuración y descubrimiento de servicios |
 | Logs en consola | Logs centralizados (CloudWatch o ELK Stack) + métricas básicas |
+
+##Uso de IA
+Todo el diseño de arquitectura, la planeación, el levantamiento de requisitos, la investigación de herramientas y tecnologías, y las decisiones técnicas fueron realizados por el equipo. El código fue desarrollado por nosotras con apoyo de Claude (Anthropic) para agilizar partes operativas, y depurado y validado por el equipo. La documentación fue escrita principalmente por nosotras y apoyada en redacción por Claude y ChatGPT.
